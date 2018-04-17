@@ -1,7 +1,7 @@
 ##### Create env file to store external API path
 
 ```bash
-echo "REACT_APP_API=https://localhost:8080" > ./.env.local
+echo "REACT_APP_API=https://vehicles-finder-api.herokuapp.com" > ./.env.local
 ```
 
 ##### Modify vehicles actions to fetch async data from an API
