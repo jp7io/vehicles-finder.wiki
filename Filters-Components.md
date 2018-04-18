@@ -85,7 +85,7 @@ class Filters extends Component {
           options={filters.colors}
         />
       </div>
-    )
+    );
   }
 }
 
@@ -115,7 +115,7 @@ class FilterSelect extends Component {
           <option key={option._id} value={option.slug}>{option.name}</option>
         ))}
       </select>
-    )
+    );
   }
 }
 
@@ -137,13 +137,15 @@ import VehiclesList from './VehiclesList';
 
 class App extends Component {
   render() {
-    <div>
-      <header>
-        ...
-      </header>
-+     <Filters />
-      <VehiclesList />
-    </div>
+    return (
+      <div>
+        <header>
+          ...
+        </header>
++       <Filters />
+        <VehiclesList />
+      </div>
+    );
   }
 );
 
