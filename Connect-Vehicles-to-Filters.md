@@ -12,7 +12,6 @@ import { fetchVehicles } from '../actions/vehicles';
 import Vehicle from './Vehicle';
 
 class VehicleList extends Component {
-
   componentWillMount() {
     this.props.fetchVehicles();
   }

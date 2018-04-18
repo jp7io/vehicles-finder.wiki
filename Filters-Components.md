@@ -102,7 +102,6 @@ nano ./src/components/FilterSelect.js
 import React, { Component } from 'react';
 
 class FilterSelect extends Component {
-
   render() {
     const { name, label, value, options, onChange } = this.props;
     return (
