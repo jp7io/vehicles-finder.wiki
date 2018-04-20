@@ -21,13 +21,12 @@ The app should be running on http://localhost:3000
 * **react-redux:** Connect React to Redux
 * **axios:** Fetch data
 * **redux-thunk:** Allow async returns in Redux actions
-* **eslint-config-airbnb:** Optional but desirable ESLint config
 
 ```bash
-yarn add lodash redux react-redux axios redux-thunk eslint-config-airbnb
+yarn add lodash redux react-redux axios redux-thunk
 ```
 
-##### Create ESLint config with minor customizations
+##### Create ESLint config
 
 ```bash
 nano .eslintrc
@@ -35,17 +34,7 @@ nano .eslintrc
 
 ```json
 {
-  "extends": "airbnb",
-  "rules": {
-      "import/prefer-default-export": 0,
-      "react/jsx-filename-extension": 0,
-      "react/prop-types": 0,
-      "react/prefer-stateless-function": 0
-  },
-  "globals": {
-    "window": true,
-    "document": true
-  }
+  "extends": "react-app"
 }
 ```
 
