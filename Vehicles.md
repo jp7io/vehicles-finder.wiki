@@ -11,21 +11,21 @@ export default {
       _id: 1,
       make: { name: 'Fiat' },
       model: { name: 'Punto' },
-      version: { name: 'Super' },
+      color: { name: 'Prata' },
       photos: [],
     },
     {
       _id: 2,
       make: { name: 'Honda' },
       model: { name: 'HR-V' },
-      version: { name: 'Mega' },
+      color: { name: 'Marrom' },
       photos: [],
     },
     {
       _id: 3,
       make: { name: 'Hyundai' },
       model: { name: 'HB20' },
-      version: { name: 'Blaster' },
+      color: { name: 'Verde' },
       photos: [],
     },
   ],
@@ -69,7 +69,7 @@ import React, { Component } from 'react';
 
 class Vehicle extends Component {
   render() {
-    const { make, model, version, photos } = this.props.vehicle;
+    const { make, model, color, photos } = this.props.vehicle;
     const photo = photos.length ?
       photos[0].url :
       'http://via.placeholder.com/240x180';
@@ -79,7 +79,7 @@ class Vehicle extends Component {
         <div>
           <b>{make.name} {model.name}</b>
         </div>
-        <div>{version.name}</div>
+        <div>{color.name}</div>
       </div>
     );
   }

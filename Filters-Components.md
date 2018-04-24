@@ -7,19 +7,19 @@ nano ./src/data/filters.js
 ```javascript
 export default {
   makes: [
-    { _id: 1, slug: 'fiat', name: 'Fiat' },
-    { _id: 2, slug: 'honda', name: 'Honda' },
-    { _id: 3, slug: 'hyundai', name: 'Hyundai' },
+    { _id: 1, name: 'Fiat' },
+    { _id: 2, name: 'Honda' },
+    { _id: 3, name: 'Hyundai' },
   ],
   models: [
-    { _id: 1, slug: 'punto', name: 'Punto' },
-    { _id: 2, slug: 'hrv', name: 'HR-V' },
-    { _id: 3, slug: 'hb20', name: 'HB20' },
+    { _id: 1, name: 'Punto' },
+    { _id: 2, name: 'HR-V' },
+    { _id: 3, name: 'HB20' },
   ],
   colors: [
-    { _id: 1, slug: 'prata', name: 'Prata' },
-    { _id: 2, slug: 'marrom', name: 'Marrom' },
-    { _id: 3, slug: 'verde', name: 'Verde' },
+    { _id: 1, name: 'Prata' },
+    { _id: 2, name: 'Marrom' },
+    { _id: 3, name: 'Verde' },
   ],
 };
 ```
@@ -112,7 +112,7 @@ class FilterSelect extends Component {
       >
         <option value="">Select {label}</option>
         {options.map(option => (
-          <option key={option._id} value={option.slug}>{option.name}</option>
+          <option key={option._id} value={option._id}>{option.name}</option>
         ))}
       </select>
     );
