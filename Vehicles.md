@@ -12,21 +12,21 @@ export default {
       make: { name: 'Fiat' },
       model: { name: 'Punto' },
       color: { name: 'Prata' },
-      photos: [],
+      photo: '',
     },
     {
       _id: 2,
       make: { name: 'Honda' },
       model: { name: 'HR-V' },
       color: { name: 'Marrom' },
-      photos: [],
+      photo: '',
     },
     {
       _id: 3,
       make: { name: 'Hyundai' },
       model: { name: 'HB20' },
       color: { name: 'Verde' },
-      photos: [],
+      photo: '',
     },
   ],
 };
@@ -69,13 +69,11 @@ import React, { Component } from 'react';
 
 class Vehicle extends Component {
   render() {
-    const { make, model, color, photos } = this.props.vehicle;
-    const photo = photos.length ?
-      photos[0].url :
-      'http://via.placeholder.com/240x180';
+    const { make, model, color, photo } = this.props.vehicle;
+    const img = photo || 'http://via.placeholder.com/240x180';
     return (
       <div className="Vehicle">
-        <img src={photo} alt={make.name} />
+        <img src={img} alt={make.name} />
         <div>
           <b>{make.name} {model.name}</b>
         </div>
