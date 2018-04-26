@@ -5,7 +5,7 @@
 * GitHub: https://github.com/jp7internet/vehicles-finder
 * GitHub API: https://github.com/jp7internet/vehicles-finder-api
 * Screenshots: https://github.com/jp7internet/vehicles-finder/wiki/Screenshots
-* Screencast: TODO (portuguese only)
+* Screencast: https://www.youtube.com/watch?v=Jc_lsCqatIw (portuguese only)
 
 ####  Live Demo
 
