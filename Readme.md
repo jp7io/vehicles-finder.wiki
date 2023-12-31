@@ -9,23 +9,23 @@ nano ./README.md
 
 #### A simple vehicles finder app with React using an existing API.
 
-####  Live Demo
+#### Live Demo
 
-* App: https://jp7internet.github.io/vehicles-finder/
-* API: https://vehicles-finder-api.herokuapp.com
+- App: https://jp7io.github.io/vehicles-finder/
+- API: https://vehicles-finder-api.herokuapp.com
 
 #### Step-by-Step Tutorial
 
-https://github.com/jp7internet/vehicles-finder/wiki
+https://github.com/jp7io/vehicles-finder/wiki
 
 #### Screenshots
 
-https://github.com/jp7internet/vehicles-finder/wiki/Screenshots
+https://github.com/jp7io/vehicles-finder/wiki/Screenshots
 
 #### Includes
 
-* React 16
-* Redux
-* Axios
-* Redux Thunk
+- React 16
+- Redux
+- Axios
+- Redux Thunk
 ```

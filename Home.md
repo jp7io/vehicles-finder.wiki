@@ -2,15 +2,15 @@
 
 #### A simple guide to build a vehicles finder app with React using an existing API.
 
-* GitHub: https://github.com/jp7internet/vehicles-finder
-* GitHub API: https://github.com/jp7internet/vehicles-finder-api
-* Screenshots: https://github.com/jp7internet/vehicles-finder/wiki/Screenshots
-* Screencast: https://www.youtube.com/watch?v=Jc_lsCqatIw (portuguese only)
+- GitHub: https://github.com/jp7io/vehicles-finder
+- GitHub API: https://github.com/jp7io/vehicles-finder-api
+- Screenshots: https://github.com/jp7io/vehicles-finder/wiki/Screenshots
+- Screencast: https://www.youtube.com/watch?v=Jc_lsCqatIw (portuguese only)
 
-####  Live Demo
+#### Live Demo
 
-* App: https://jp7internet.github.io/vehicles-finder/
-* API: https://vehicles-finder-api.herokuapp.com
+- App: https://jp7io.github.io/vehicles-finder/
+- API: https://vehicles-finder-api.herokuapp.com
 
 #### Step-by-Step Tutorial
 
